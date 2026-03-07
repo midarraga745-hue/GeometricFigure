@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GeometricFigure.Backend/GeometricFigures.Backend.csproj" />
+  <Project Path="GeometricFigure.Frontend/GeometricFigures.Frontend.csproj" />
+</Solution>
